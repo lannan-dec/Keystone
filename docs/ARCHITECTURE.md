@@ -15,6 +15,11 @@ Keystone is a new project with no product code yet; the stack and purpose are st
 | `AGENTS.md` | the constitution (Part A) and repository facts (Part B) | `AGENTS.md` |
 | `scripts/` | lint, push guard, transcript saver | `docs/HARNESS.md` |
 | `docs/` | ADRs, memory graph, sessions, plans | `docs/HARNESS.md` |
+| `keystone/` | placeholder Python package (`__version__` only); provisional until the stack is chosen | `docs/plans/PLAN-first-tested-module-prove-the-loop-2612100953.md` |
+| `tests/` | pytest tests; `pytest.ini` puts the repository root on the import path | `AGENTS.md` Part B |
+
+<!-- verify: exists keystone/__init__.py -->
+<!-- verify: exists tests/test_version.py -->
 
 ## Flows
 
@@ -24,6 +29,8 @@ Keystone is a new project with no product code yet; the stack and purpose are st
 
 - **Governance is enforced by git and CI, not vendor hooks.** Bought by: the harness adoption decision (ADR-0001).
   <!-- verify: exists docs/adr/0001-adopt-harness.md -->
+- **Coverage floors only rise.** Both are 100% as set by the first module. Bought by: the ratchet rule in Part A.
+  <!-- verify: exists coverage_baseline.json -->
   <!-- verify: exists AGENTS.md -->
   <!-- verify: exists docs/adr/README.md -->
   <!-- verify: exists docs/memory/MEMORY.md -->
